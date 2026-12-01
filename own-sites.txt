@@ -1,0 +1,5 @@
+payload:
+  # User's own websites (default DIRECT; switchable to a proxy in the group)
+  - '+.dalongzhuazi.top'
+  - '+.manxia.top'
+  - '+.superterra.online'
