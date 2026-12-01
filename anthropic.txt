@@ -1,0 +1,5 @@
+payload:
+  # Anthropic / Claude
+  - '+.anthropic.com'
+  - '+.claude.ai'
+  - '+.claude.com'

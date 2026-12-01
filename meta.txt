@@ -9,6 +9,7 @@ payload:
   - '+.whatsapp.net'
   - '+.messenger.com'
   - '+.meta.com'
+  - '+.meta.ai'
   - '+.fb.me'
   - '+.facebook.net'
   - '+.fbwat.ch'

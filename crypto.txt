@@ -1,0 +1,39 @@
+payload:
+  # Binance
+  - '+.binance.com'
+  - '+.binance.us'
+  # Gate.io
+  - '+.gate.io'
+  # Bybit
+  - '+.bybit.com'
+  # Polymarket
+  - '+.polymarket.com'
+  # OKX
+  - '+.okx.com'
+  - '+.okex.com'
+  # Coinbase
+  - '+.coinbase.com'
+  # Kraken
+  - '+.kraken.com'
+  # KuCoin
+  - '+.kucoin.com'
+  # Bitstamp
+  - '+.bitstamp.net'
+  # Bitfinex
+  - '+.bitfinex.com'
+  # HTX / Huobi
+  - '+.htx.com'
+  - '+.huobi.com'
+  # Bitget
+  - '+.bitget.com'
+  # MEXC
+  - '+.mexc.com'
+  # Crypto.com
+  - '+.crypto.com'
+  # Gemini (crypto exchange — NOT Google Gemini AI)
+  - '+.gemini.com'
+  # Uniswap
+  - '+.uniswap.org'
+  # CoinGecko / CoinMarketCap
+  - '+.coingecko.com'
+  - '+.coinmarketcap.com'

@@ -1,0 +1,8 @@
+payload:
+  # OpenAI / ChatGPT
+  - '+.openai.com'
+  - '+.chatgpt.com'
+  - 'oaistatic.com'
+  - 'oaiusercontent.com'
+  - '+.openai.org'
+  - '+.sora.com'

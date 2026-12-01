@@ -1,5 +1,6 @@
 payload:
   - '+.microsoft.com'
+  - '+.bing.com'
   - '+.office.com'
   - '+.live.com'
   - '+.outlook.com'

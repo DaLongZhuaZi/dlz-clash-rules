@@ -1,4 +1,20 @@
 payload:
+  # Google Gemini / AI Studio / Antigravity (moved from ai.txt)
+  - '+.gemini.google.com'
+  - '+.aistudio.google.com'
+  - 'generativelanguage.googleapis.com'
+  - 'alkalimakersuite-pa.clients6.google.com'
+  - 'webchannel-alkalimakersuite-pa.clients6.google.com'
+  - 'proactivebackend-pa.googleapis.com'
+  - 'geminiweb-pa.clients.google.com'
+  - 'geminiweb-pa.clients6.google.com'
+  - 'cloudcode-pa.googleapis.com'
+  - 'daily-cloudcode-pa.googleapis.com'
+  - 'antigravity.googleapis.com'
+  - 'antigravity-pa.googleapis.com'
+  - 'aicode.googleapis.com'
+  - 'notebooklm.googleapis.com'
+  - 'cloudaicompanion.googleapis.com'
   # YouTube (not on google.com)
   - '+.youtube.com'
   - '+.youtu.be'
