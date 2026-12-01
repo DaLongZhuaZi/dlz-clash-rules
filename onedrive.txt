@@ -1,0 +1,8 @@
+payload:
+  - 'onedrive.live.com'
+  - '+.onedrive.live.com'
+  - '+.onedrive.com'
+  - '+.1drv.com'
+  - '+.1drv.ms'
+  - 'api.onedrive.com'
+  - '+.api.onedrive.com'

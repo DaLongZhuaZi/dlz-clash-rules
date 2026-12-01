@@ -1,0 +1,41 @@
+payload:
+  # Steam
+  - '+.steampowered.com'
+  - '+.steamcommunity.com'
+  - '+.steamstatic.com'
+  - '+.steamcontent.com'
+  - '+.steampipe.com'
+  # Epic Games
+  - '+.epicgames.com'
+  - '+.epicgames.dev'
+  - '+.unrealengine.com'
+  - '+.easyanticheat.net'
+  # EA / Origin
+  - '+.ea.com'
+  - '+.origin.com'
+  - '+.eaassets.com'
+  # Blizzard / Battle.net
+  - '+.battle.net'
+  - '+.blizzard.com'
+  - '+.blz-contentstack.com'
+  # Riot Games
+  - '+.riotgames.com'
+  - '+.leagueoflegends.com'
+  - '+.valorant.com'
+  # Ubisoft
+  - '+.ubisoft.com'
+  - '+.uplay.com'
+  # Rockstar
+  - '+.rockstargames.com'
+  # Nintendo / PlayStation / Xbox
+  - '+.nintendo.com'
+  - '+.nintendo.net'
+  - '+.playstation.com'
+  - '+.playstation.net'
+  - '+.xboxlive.com'
+  # Others
+  - '+.roblox.com'
+  - '+.minecraft.net'
+  - '+.mojang.com'
+  - '+.gog.com'
+  - '+.itch.io'
