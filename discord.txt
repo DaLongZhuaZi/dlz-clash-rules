@@ -1,0 +1,8 @@
+payload:
+  - '+.discord.com'
+  - '+.discordapp.com'
+  - '+.discord.gg'
+  - '+.discord.media'
+  - '+.cdn.discordapp.com'
+  - '+.discordapp.net'
+  - '+.gateway.discord.gg'

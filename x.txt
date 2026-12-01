@@ -1,0 +1,8 @@
+payload:
+  - '+.x.com'
+  - '+.twitter.com'
+  - '+.twimg.com'
+  - '+.t.co'
+  - '+.abs.twimg.com'
+  - '+.api.twitter.com'
+  - '+.mobile.twitter.com'

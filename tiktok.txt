@@ -1,0 +1,12 @@
+payload:
+  - '+.tiktok.com'
+  - '+.tiktokv.com'
+  - '+.tiktokcdn.com'
+  - '+.tiktokcdn-us.com'
+  - '+.musically.com'
+  - '+.byteoversea.com'
+  - '+.bytedance.com'
+  - '+.bytecdn.cn'
+  - '+.tiktokv.eu'
+  - '+.ibytedtos.com'
+  - '+.snssdk.com'

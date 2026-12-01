@@ -1,0 +1,9 @@
+payload:
+  - '+.telegram.org'
+  - '+.telegram.com'
+  - '+.t.me'
+  - '+.telegram.me'
+  - '+.telegram.dog'
+  - '+.cdn.telegram.org'
+  - '+.telegra.ph'
+  - '+.telegram.space'

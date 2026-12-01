@@ -1,0 +1,7 @@
+payload:
+  - '+.amazonaws.com'
+  - '+.aws.amazon.com'
+  - '+.cloudfront.net'
+  - '+.awsstatic.com'
+  - '+.s3.amazonaws.com'
+  - '+.amazonwebservices.com'

@@ -1,0 +1,11 @@
+payload:
+  - '+.cloudflare.com'
+  - '+.cloudflare.net'
+  - '+.one.one.one.one'
+  - '+.workers.dev'
+  - '+.pages.dev'
+  - '+.cloudflareinsights.com'
+  - '+.cloudflarestatus.com'
+  - '+.cloudflareaccess.com'
+  - '+.cloudflare.tv'
+  - '+.cfdata.org'
