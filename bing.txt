@@ -1,0 +1,7 @@
+payload:
+  # Bing search + Copilot (split from microsoft.txt; default DIRECT)
+  - '+.bing.com'
+  - '+.bing.net'
+  - '+.bingapis.com'
+  - '+.copilot.microsoft.com'
+  - '+.copilot.ai'
