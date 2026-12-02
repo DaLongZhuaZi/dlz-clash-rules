@@ -1,0 +1,15 @@
+payload:
+  # JD 京东系 — force DIRECT
+  - '+.jd.com'
+  - '+.jd.hk'
+  - '+.360buy.com'
+  - '+.360buyimg.com'
+  - '+.3.cn'
+  - '+.jdcloud.com'
+  - '+.jdcdn.com'
+  - '+.jdpay.com'
+  - '+.jdhealth.com'
+  - '+.jdl.com'
+  - '+.jdlogistics.com.cn'
+  - '+.7fresh.com'
+  - '+.paipai.com'
