@@ -1,27 +1,5 @@
 payload:
-  # Tencent Cloud International CDN (often misclassified as CN; used by blocked apps e.g. JavDB tp.spfcas.com)
-  - '+.cdn.dnsv1.com'
+  # Tencent Cloud International CDN (intl only; domestic Tencent CDN stays DIRECT via GEOIP)
   - '+.intlscdn.com'
-  - '+.tcdn.qcloud.com'
-  # Alibaba Cloud CDN (international)
-  - '+.alicdn.com'
-  - '+.aliyuncdn.com'
-  - '+.cdn.aliyuncs.com'
-  # Akamai
-  - '+.akamaihd.net'
-  - '+.akamaized.net'
-  - '+.edgesuite.net'
-  # Fastly
-  - '+.fastly.net'
-  - '+.fastlylb.net'
-  # Microsoft Azure CDN
-  - '+.azureedge.net'
-  - '+.azurefd.net'
-  # Upyun
-  - '+.upcdn.net'
-  # Qiniu
-  - '+.qiniucdn.com'
-  - '+.qnssl.com'
-  # Other CDNs used by overseas services
+  # JavDB app CDN (specific; the general Tencent/Alibaba CDN domains are too broad and break domestic apps like Xiaohongshu)
   - '+.spfcas.com'
-  - '+.cloudflarecdn.com'
