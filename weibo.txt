@@ -1,0 +1,14 @@
+payload:
+  # Weibo 微博系 — force DIRECT
+  - '+.weibo.com'
+  - '+.weibo.cn'
+  - '+.weibocdn.com'
+  - '+.sina.com'
+  - '+.sina.com.cn'
+  - '+.sina.cn'
+  - '+.sinajs.cn'
+  - '+.sinaimg.cn'
+  - '+.sinaapp.com'
+  - '+.t.cn'
+  - '+.miaopai.com'
+  - '+.yixia.com'
