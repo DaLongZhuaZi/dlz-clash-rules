@@ -1,0 +1,9 @@
+payload:
+  # Baidu 百度全系 — force DIRECT
+  - '+.baidu.com'
+  - '+.baidubce.com'
+  - '+.baidustatic.com'
+  - '+.bdstatic.com'
+  - '+.bcebos.com'
+  - '+.haokan.com'
+  - '+.duapp.com'
