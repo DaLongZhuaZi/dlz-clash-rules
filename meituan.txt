@@ -1,0 +1,9 @@
+payload:
+  # Meituan 美团系 — force DIRECT
+  - '+.meituan.com'
+  - '+.meituan.net'
+  - '+.dianping.com'
+  - '+.dpfile.com'
+  - '+.maoyan.com'
+  - '+.maoyan.net'
+  - '+.sankuai.com'
