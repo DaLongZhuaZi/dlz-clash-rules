@@ -47,3 +47,6 @@ payload:
   - '+.levelinfinite.com'
   - '+.proximabeta.com'
   - '+.tencentgames.com'
+  # Tencent international game servers (NIKKE global: aws-na.intlgame.com)
+  - '+.intlgame.com'
+  - '+.intlgame.net'
