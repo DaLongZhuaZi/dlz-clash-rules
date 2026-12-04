@@ -39,3 +39,11 @@ payload:
   - '+.mojang.com'
   - '+.gog.com'
   - '+.itch.io'
+  # NIKKE / Level Infinite
+  - '+.nikke-en.com'
+  - '+.nikke-jp.com'
+  - '+.nikke-kr.com'
+  - '+.nikke.com'
+  - '+.levelinfinite.com'
+  - '+.proximabeta.com'
+  - '+.tencentgames.com'
